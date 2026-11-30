@@ -7,7 +7,7 @@ from telegram.ext import (
 )
 
 
-TOKEN = "9104541169:AAEaoY1D-fqA02F9WNYGJWXvKigUYfb0wlw"
+TOKEN = ""
 
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
